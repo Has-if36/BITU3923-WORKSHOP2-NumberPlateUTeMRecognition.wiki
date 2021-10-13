@@ -12,7 +12,7 @@ Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
 
 
 # Basic FileZilla Instruction:
-## **Server side**
+## Server side
 1. Install/Start FileZilla (Server) from XAMPP Control Panel
 2. On the 'Edit' tab (top left corner), open 'Users'
 4. In 'general', Add User, For Ex; pnrAdmin (Plate Number Recognition)
@@ -23,7 +23,7 @@ Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
 8. On 'Directories' category, tick necessary item (all if want)
 9. Make sure to allow firewall
 
-## **Allow Firewall for FileZilla (Server)**
+## Allow Firewall for FileZilla (Server)
 1. Open Firewall, go to 'Advanced Settings' (on the left bar)
 2. Go to 'Inbound Rules' (on the left bar), add 'New Rule...' (on the right bar)
 3.1. 'Rule Type', set to 'port'
@@ -38,7 +38,7 @@ Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
 **NOTE**: You should still be safe even after allowing this in your Firewall, unless you port forward this port 21 (which allows port 21 goes public)
 **Note**: This will only allow any device shared same network with the server to enter (aka. Intranet)
 
-## **Client side**
+## Client side
 1. Download and install FileZilla for Client (There are two types of Software, FileZilla (Client) and FileZilla (Server))
 2. For host, put your IP Address of the server
 3. Username and password is the same one as you created in server side (Step 3 and 4)
