@@ -1,4 +1,5 @@
 Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
+
 Basic Phoone Webcam Instruction:
 1. Install IP Webcam for phone
 2. Run and start the server, make sure you're connected with Wi-Fe (shared with your PC), not mobile data
