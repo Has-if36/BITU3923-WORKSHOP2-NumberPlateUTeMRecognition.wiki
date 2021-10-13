@@ -24,6 +24,7 @@ Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
 8. On 'Directories' category, tick necessary item (all if want)
 9. Make sure to allow firewall
 
+
 **Allow Firewall for FileZilla (Server)**
 1. Open Firewall, go to 'Advanced Settings' (on the left bar)
 2. Go to 'Inbound Rules' (on the left bar), add 'New Rule...' (on the right bar)
@@ -38,6 +39,7 @@ Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
 7. add 'New Rule...' and repeat Step 3, But in 'Protocol and Ports', set to 'UDP'
 **NOTE**: You should still be safe even after allowing this in your Firewall, unless you port forward this port 21 (which allows port 21 goes public)
 **Note**: This will only allow any device shared same network with the server to enter (aka. Intranet)
+
 
 **Client side**
 1. Download and install FileZilla for Client (There are two types of Software, FileZilla (Client) and FileZilla (Server))
