@@ -1,6 +1,6 @@
 Welcome to the BITU3923-WORKSHOP2-NumberPlateUTeMRecognition wiki!
 
-Basic Phone Webcam Instruction:
+# Basic Phone Webcam Instruction:
 1. Install IP Webcam for phone
 2. Run and start the server, make sure you're connected with Wi-Fe (shared with your PC), not mobile data
 3. Use the IP address displayed on the bottom screen
@@ -12,8 +12,8 @@ Basic Phone Webcam Instruction:
 
 
 
-Basic FileZilla Instruction:
-# Server side:
+# Basic FileZilla Instruction:
+**Server side:**
 1. Install/Start FileZilla (Server) from XAMPP Control Panel
 2. On the 'Edit' tab (top left corner), open 'Users'
 4. In 'general', Add User, For Ex; pnrAdmin (Plate Number Recognition)
@@ -24,7 +24,7 @@ Basic FileZilla Instruction:
 8. On 'Directories' category, tick necessary item (all if want)
 9. Make sure to allow firewall
 
-# Allow Firewall for FileZilla (Server)
+**Allow Firewall for FileZilla (Server)**
 1. Open Firewall, go to 'Advanced Settings' (on the left bar)
 2. Go to 'Inbound Rules' (on the left bar), add 'New Rule...' (on the right bar)
 3.1. 'Rule Type', set to 'port'
@@ -36,10 +36,10 @@ Basic FileZilla Instruction:
 5. Go to 'Outbound Rules' (on the left bar), add 'New Rule...' (on the right bar)
 6. add 'New Rule...' and repeat Step 3
 7. add 'New Rule...' and repeat Step 3, But in 'Protocol and Ports', set to 'UDP'
-NOTE: You should still be safe even after allowing this in your Firewall, unless you port forward this port 21 (which allows port 21 goes public)
-Note: This will only allow any device shared same network with the server to enter (aka. Intranet)
+**NOTE**: You should still be safe even after allowing this in your Firewall, unless you port forward this port 21 (which allows port 21 goes public)
+**Note**: This will only allow any device shared same network with the server to enter (aka. Intranet)
 
-# Client side
+**Client side**
 1. Download and install FileZilla for Client (There are two types of Software, FileZilla (Client) and FileZilla (Server))
 2. For host, put your IP Address of the server
 3. Username and password is the same one as you created in server side (Step 3 and 4)
